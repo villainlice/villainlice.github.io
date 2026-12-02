@@ -229,6 +229,37 @@
     window.addEventListener('resize', setOffset);
   }
 
+  // Lead tracking: WhatsApp, phone and e-mail clicks are sent to GA4 as events
+  // (whatsapp_click, phone_click, email_click). Only sent after consent, because
+  // gtag is loaded only in loadTracking().
+  function leadEventFor(href) {
+    if (!href) return null;
+    if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|(www\.)?whatsapp\.com)\//i.test(href)) return 'whatsapp_click';
+    if (/^tel:/i.test(href)) return 'phone_click';
+    if (/^mailto:/i.test(href)) return 'email_click';
+    return null;
+  }
+
+  function buttonPosition(a) {
+    if (a.closest('.floating-whatsapp')) return 'floating';
+    if (a.closest('.pre-contact-cta')) return 'pre_contact';
+    if (a.closest('.contact-info')) return 'contact_info';
+    if (a.closest('#contact')) return 'contact';
+    return 'other';
+  }
+
+  document.addEventListener('click', (e) => {
+    const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    const eventName = leadEventFor(a.getAttribute('href'));
+    if (!eventName || !trackingLoaded || typeof window.gtag !== 'function') return;
+    window.gtag('event', eventName, {
+      page_language: getLang(),
+      button_position: buttonPosition(a),
+      transport_type: 'beacon'
+    });
+  }, true);
+
   document.addEventListener('DOMContentLoaded', () => {
     const consent = getConsent();
     if (consent === 'accepted') {
