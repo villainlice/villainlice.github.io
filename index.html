@@ -38,7 +38,7 @@
 <link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
 <meta content="#082b23" name="theme-color"/>
-<link rel="preload" as="image" type="image/webp" imagesrcset="/villa-garden-exterior-640.webp?v=1700 640w, /villa-garden-exterior-960.webp?v=1700 960w, /villa-garden-exterior-1440.webp?v=1700 1440w" imagesizes="(max-width: 700px) 94vw, 48vw"/><link href="/style.css?v=1700" rel="stylesheet"/>
+<link rel="preload" as="image" type="image/webp" imagesrcset="/villa-garden-exterior-640.webp?v=1700 640w, /villa-garden-exterior-960.webp?v=1700 960w, /villa-garden-exterior-1440.webp?v=1700 1440w" imagesizes="(max-width: 700px) 94vw, 48vw"/><link href="/style.css?v=2000" rel="stylesheet"/>
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -89,6 +89,22 @@
       }
     }
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Göcek İnlice Satılık Villa | Aynı Parselde 2 Villa, Özel Havuzlu – Sahibinden",
+  "description": "Göcek İnlice’de sahibinden satılık, aynı parsel üzerinde iki ayrı villa: 240 m² triplex villa ve özel havuzlu 100 m² dubleks villa. Villalar yalnızca birlikte satılır.",
+  "thumbnailUrl": [
+    "https://gocektwinvillas.com/video-tr.jpg"
+  ],
+  "uploadDate": "2026-12-02T17:33:00+03:00",
+  "duration": "PT1M2S",
+  "embedUrl": "https://www.youtube.com/embed/ZtTlViVLEQM",
+  "contentUrl": "https://www.youtube.com/watch?v=ZtTlViVLEQM",
+  "inLanguage": "tr"
 }
 </script>
 </head>
@@ -311,6 +327,21 @@
 <img alt="İnlice Plajı ve turkuaz sahil" decoding="async" loading="lazy" src="/ince-beach.jpg?v=1900" width="1202" height="720" srcset="/ince-beach-640.webp?v=1700 640w, /ince-beach-960.webp?v=1700 960w" sizes="(max-width: 700px) 94vw, (max-width: 1100px) 48vw, 680px"></div>
 </div>
 </section>
+<section class="video-tour" id="video">
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">TANITIM VİDEOSU</div>
+<h2>Villaları 1 Dakikada Gezin</h2>
+<p>Aynı parseldeki iki villayı, havuzu ve İnlice’nin konumunu kısa videoda izleyin.</p>
+</div>
+<div class="video-frame" data-yt="ZtTlViVLEQM">
+<button class="video-play" type="button" aria-label="Videoyu oynat">
+<img alt="Göcek İnlice Satılık Villa | Aynı Parselde 2 Villa, Özel Havuzlu – Sahibinden" decoding="async" loading="lazy" src="/video-tr.jpg?v=1800" width="1280" height="720">
+<span class="video-play-icon" aria-hidden="true"></span>
+</button>
+</div>
+</div>
+</section>
 <section class="location" id="location">
 <div class="container location-grid">
 <div>
@@ -376,5 +407,7 @@
 <img alt="Göcek Twin Villas fotoğrafı" id="lightboxImage" src=""/>
 </div>
 <script src="/gallery.js?v=1700"></script>
+<script>document.querySelectorAll('.video-frame').forEach(function(f){f.querySelector('.video-play').addEventListener('click',function(){var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+f.dataset.yt+'?autoplay=1&rel=0';i.title=f.querySelector('img').alt;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;f.innerHTML='';f.appendChild(i);});});</script>
+
 </body>
 </html>

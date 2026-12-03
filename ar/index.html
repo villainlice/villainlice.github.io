@@ -38,7 +38,7 @@
 <link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
 <meta content="#082b23" name="theme-color"/>
-<link rel="preload" as="image" type="image/webp" imagesrcset="/villa-garden-exterior-640.webp?v=1700 640w, /villa-garden-exterior-960.webp?v=1700 960w, /villa-garden-exterior-1440.webp?v=1700 1440w" imagesizes="(max-width: 700px) 94vw, 48vw"/><link href="/style.css?v=1700" rel="stylesheet"/>
+<link rel="preload" as="image" type="image/webp" imagesrcset="/villa-garden-exterior-640.webp?v=1700 640w, /villa-garden-exterior-960.webp?v=1700 960w, /villa-garden-exterior-1440.webp?v=1700 1440w" imagesizes="(max-width: 700px) 94vw, 48vw"/><link href="/style.css?v=2000" rel="stylesheet"/>
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -89,6 +89,22 @@
       }
     }
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "فلل للبيع في تركيا – غوجيك فتحية | فيلتان مع مسبح خاص من المالك",
+  "description": "فيلتان للبيع على نفس قطعة الأرض في غوجيك – إنليجه، فتحية، تركيا: فيلا من ثلاثة طوابق بمساحة 240 م² وفيلا بمسبح خاص بمساحة 100 م². تباعان معاً فقط، مباشرة من المالك.",
+  "thumbnailUrl": [
+    "https://gocektwinvillas.com/video-ar.jpg"
+  ],
+  "uploadDate": "2026-12-03T10:31:00+03:00",
+  "duration": "PT1M2S",
+  "embedUrl": "https://www.youtube.com/embed/Fho4isQE0ZI",
+  "contentUrl": "https://www.youtube.com/watch?v=Fho4isQE0ZI",
+  "inLanguage": "ar"
 }
 </script>
 </head>
@@ -307,6 +323,21 @@
 <img alt="شاطئ إنليجه قرب غوجيك في تركيا" decoding="async" loading="lazy" src="/ince-beach.jpg?v=1900" width="1202" height="720" srcset="/ince-beach-640.webp?v=1700 640w, /ince-beach-960.webp?v=1700 960w" sizes="(max-width: 700px) 94vw, (max-width: 1100px) 48vw, 680px"></div>
 </div>
 </section>
+<section class="video-tour" id="video">
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">فيديو تعريفي</div>
+<h2>جولة في الفلل خلال دقيقة</h2>
+<p>شاهد الفيلتين والمسبح الخاص وموقع إنليجه في فيديو قصير.</p>
+</div>
+<div class="video-frame" data-yt="Fho4isQE0ZI">
+<button class="video-play" type="button" aria-label="تشغيل الفيديو">
+<img alt="فلل للبيع في تركيا – غوجيك فتحية | فيلتان مع مسبح خاص من المالك" decoding="async" loading="lazy" src="/video-ar.jpg?v=1800" width="1280" height="720">
+<span class="video-play-icon" aria-hidden="true"></span>
+</button>
+</div>
+</div>
+</section>
 <section class="location" id="location">
 <div class="container location-grid">
 <div>
@@ -372,5 +403,7 @@
 <img alt="صورة Göcek Twin Villas" id="lightboxImage" src=""/>
 </div>
 <script src="/gallery.js?v=1700"></script>
+<script>document.querySelectorAll('.video-frame').forEach(function(f){f.querySelector('.video-play').addEventListener('click',function(){var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+f.dataset.yt+'?autoplay=1&rel=0';i.title=f.querySelector('img').alt;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;f.innerHTML='';f.appendChild(i);});});</script>
+
 </body>
 </html>
