@@ -168,8 +168,8 @@ footer{padding:22px 22px 85px;text-align:center;color:#aab8b3;background:var(--d
 .market-seo{background:#fff;padding-top:58px;padding-bottom:58px}
 .market-copy{max-width:960px;margin:0 auto;text-align:center;color:#45594f;font-size:17px}
 .market-copy p{margin-bottom:14px}
-.market-keywords{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:23px}
-.market-keywords span{display:inline-block;padding:7px 11px;border:1px solid #d8e3dd;border-radius:999px;background:#f3f7f5;color:#123c32;font-size:12px;font-weight:800}
+
+
 .faq-wrap{max-width:1000px;margin:42px auto 0}
 .faq-wrap>h2{text-align:center;color:#123c32;font-size:clamp(25px,3vw,34px);margin-bottom:20px}
 .faq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -326,3 +326,18 @@ body.gtv-banner-open .floating-whatsapp{bottom:calc(var(--gtv-banner-h,0px) + 22
 .video-play-icon:after{content:"";position:absolute;left:34px;top:26px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff}
 .video-play:focus-visible{outline:3px solid #d4ad5d;outline-offset:3px}
 @media(max-width:600px){.video-play-icon{width:64px;height:64px;margin:-32px 0 0 -32px}.video-play-icon:after{left:26px;top:20px;border-width:12px 0 12px 20px}}
+/* v21 buyer guide + living */
+.buyer-guide{background:#f7f3ea}
+.guide-steps{list-style:none;counter-reset:st;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;max-width:1100px;margin:0 auto;padding:0}
+.guide-steps li{counter-increment:st;position:relative;padding:46px 18px 18px;border:1px solid #e0e8e4;border-radius:10px;background:#fff}
+.guide-steps li:before{content:counter(st);position:absolute;top:14px;left:18px;width:24px;height:24px;border-radius:50%;background:#082b23;color:#d4ad5d;font-weight:800;font-size:13px;line-height:24px;text-align:center}
+[dir=rtl] .guide-steps li:before{left:auto;right:18px}
+.guide-steps h3{color:#123c32;font-size:16px;margin-bottom:6px}
+.guide-steps p{color:#45594f;font-size:15px}
+.guide-notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;max-width:1100px;margin:16px auto 0}
+.guide-note{padding:20px;border-radius:10px;background:#082b23;color:#e1e9e5}
+.guide-note h3{color:#e2c680;font-size:16px;margin-bottom:6px}
+.guide-note-gold{background:#123c32}
+.guide-disclaimer{max-width:1100px;margin:14px auto 0;color:#4f5f57;font-size:13px;text-align:center}
+.living{background:#fff}
+.living-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;max-width:1100px;margin:0 auto}
